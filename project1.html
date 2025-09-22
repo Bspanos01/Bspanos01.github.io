@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Project 1 — AI Study Companion · Bill Spanos</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@200;300;400;500;600;700&display=swap"
+    rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+  <script src="https://unpkg.com/feather-icons"></script>
+</head>
+
+<body>
+
+  <header class="site-header">
+    <div class="brand">Bill Spanos</div>
+    <nav class="nav">
+      <a class="btn " href="index.html">Home</a>
+      <a class="btn " href="projects.html">Personal Projects</a>
+      <a class="btn " href="hobbies.html">Hobbies</a>
+      <a class="btn active" href="project1.html" target="_self">Project 1</a>
+      <a class="btn " href="project2.html" target="_self">Project 2</a>
+    </nav>
+  </header>
+
+  <main class="container">
+    <section class="card">
+      <h1 class="title">Project 1 — AI Study Companion</h1>
+      <div class="hr"></div>
+      <div class="grid two">
+        <article class="card">
+          <h3 class="item-title">Overview</h3>
+          <ul class="bullets desc">
+            <li>A simple web app where students type in AI concepts and get structured study aids.</li>
+            <li>Helps reinforce AI learning with interactive quizzes and study cards.</li>
+          </ul>
+        </article>
+        <article class="card">
+          <h3 class="item-title">Key Features</h3>
+          <ul class="bullets desc">
+            <li>Input field for entering AI topics.</li>
+            <li>Displays definition, diagram, and practice question.</li>
+          </ul>
+        </article>
+        <article class="card">
+          <h3 class="item-title">Tech Stack</h3>
+          <div class="kv">
+            <li>HTML</li>
+            <li>CSS</li>
+            <li>JavaScript</li>
+
+
+            </ul>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">© <span id="y"></span> Bill Spanos</footer>
+  <script>feather.replace(); document.getElementById('y').textContent = new Date().getFullYear();</script>
+</body>
+
+</html>

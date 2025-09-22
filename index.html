@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Bill Spanos — Resume</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@200;300;400;500;600;700&display=swap"
+    rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+  <script src="https://unpkg.com/feather-icons"></script>
+</head>
+
+<body>
+
+  <header class="site-header">
+    <div class="brand">Bill Spanos</div>
+    <nav class="nav">
+      <a class="btn active" href="index.html">Home</a>
+      <a class="btn " href="projects.html">Personal Projects</a>
+      <a class="btn " href="hobbies.html">Hobbies</a>
+      <a class="btn " href="./project1.html" target="_self">Project 1</a>
+      <a class="btn " href="./project2.html" target="_self">Project 2</a>
+    </nav>
+  </header>
+
+  <main class="container">
+    <section class="card header-card">
+      <div class="avatar">
+        <img src="images/BPFP.jpeg" alt="Photo of Bill Spanos" />
+      </div>
+      <div>
+        <h1 class="name">Bill Spanos</h1>
+        <p class="role">Artificial Intelligence Major · Aspiring AI & Cybersecurity Professional</p>
+        <div class="actions">
+          <a class="chip" href="mailto:Bspanos0@gmail.com"><i data-feather="mail"></i> Bspanos0@gmail.com</a>
+          <a class="chip" href="tel:+15868500711"><i data-feather="phone"></i> 586‑850‑0711</a>
+          <a class="chip" href="https://www.linkedin.com/in/billspanos" target="_blank" rel="noopener"><i
+              data-feather="linkedin"></i> LinkedIn</a>
+        </div>
+      </div>
+    </section>
+    <section class="card">
+      <h2 class="title">Objective</h2>
+      <p class="desc">Ambitious and critical‑thinking artificial intelligence major seeking an internship in the
+        computer science industry. Eager to leverage creative problem‑solving skills and an adaptable, driven mindset to
+        contribute and grow professionally.</p>
+    </section>
+    <section class="grid two">
+      <article class="card">
+        <h3 class="title">Education</h3>
+        <ul class="list">
+          <li>
+            <div class="item-pre">Expected Graduation · April 2027</div>
+            <div class="item-title">B.S. in Artificial Intelligence</div>
+            <div class="item-sub">Oakland University · Rochester, MI</div>
+          </li>
+          <li>
+            <div class="item-title">Macomb Community College</div>
+            <div class="item-sub">Warren, MI</div>
+          </li>
+        </ul>
+      </article>
+      <article class="card">
+        <h3 class="title">Skills</h3>
+        <ul class="pill-list">
+          <li>Python</li>
+          <li>Attention to Detail</li>
+          <li>Teamwork</li>
+          <li>Leadership</li>
+          <li>Time Management</li>
+          <li>Fluent in Greek</li>
+        </ul>
+      </article>
+    </section>
+    <section class="card">
+      <h3 class="title">Experience</h3>
+      <ul class="timeline">
+        <li>
+          <div class="item-pre">Sep 2025 – Present · Auburn Hills, MI</div>
+          <div class="item-title">PC Technician Intern — AM General</div>
+          <ul class="desc bullets">
+            <li>Provide end‑user support: hardware diagnostics, software setup, and system maintenance.</li>
+            <li>Assist IT operations and documentation to improve reliability and efficiency.</li>
+          </ul>
+        </li>
+        <li>
+          <div class="item-pre">Jun 2025 – Jul 2025 · Troy, MI</div>
+          <div class="item-title">Technology & Innovation Intern — HAP</div>
+          <ul class="desc bullets">
+            <li>Built AI‑assisted financial forecasting; benchmarked against peer healthcare companies.</li>
+            <li>Contributed to AI & innovation strategy across healthcare technology teams.</li>
+          </ul>
+        </li>
+        <li>
+          <div class="item-pre">May 2025 – Jun 2025 · Auburn Hills, MI</div>
+          <div class="item-title">Information Security & IS&S Intern — AM General</div>
+          <ul class="desc bullets">
+            <li>Performed cybersecurity assessments; supported access control implementations.</li>
+            <li>Provided cross‑department technical support for hardware and software issues.</li>
+          </ul>
+        </li>
+      </ul>
+    </section>
+    <section class="card">
+      <h3 class="title">Activities & Leadership</h3>
+      <ul class="list bullets">
+        <li class="item-title">USBC Youth Open National Champion (2019)</li>
+        <li class="item-title">Active U.S. stock market study & trading</li>
+        <li class="item-title">Member, AHEPA</li>
+        <li class="item-title">Theta Chi Fraternity — Resolute Man Chair</li>
+      </ul>
+    </section>
+  </main>
+
+  <footer class="site-footer">© <span id="y"></span> Bill Spanos</footer>
+  <script>feather.replace(); document.getElementById('y').textContent = new Date().getFullYear();</script>
+</body>
+
+</html>

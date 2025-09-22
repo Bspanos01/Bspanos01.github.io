@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Hobbies & Interests — Bill Spanos</title>
+  <link rel="stylesheet" href="style.css" />
+  <script src="https://unpkg.com/feather-icons"></script>
+</head>
+
+<body>
+  <header class="site-header">
+    <div class="brand">Bill Spanos</div>
+    <nav class="nav">
+      <a class="btn" href="index.html">Home</a>
+      <a class="btn" href="projects.html">Personal Projects</a>
+      <a class="btn active" href="hobbies.html">Hobbies</a>
+      <a class="btn alt" href="https://example.com/classmate1" target="_blank" rel="noopener">Project 1</a>
+      <a class="btn alt" href="https://example.com/classmate2" target="_blank" rel="noopener">Project 2</a>
+    </nav>
+  </header>
+
+  <main class="container">
+    <section class="card">
+      <h1 class="title">Hobbies & Interests</h1>
+      <div class="grid two">
+        <article class="card">
+          <h3 class="item-title"><i data-feather="target"></i> Bowling</h3>
+          <p class="desc">USBC Youth Open National Champion (2019); Pepsi State Champion (2018)</p>
+        </article>
+        <article class="card">
+          <h3 class="item-title"><i data-feather="bar-chart-2"></i> Markets</h3>
+          <p class="desc">Study and trade the U.S. stock market; build tools that blend AI with technical analysis.</p>
+        </article>
+        <article class="card">
+          <h3 class="item-title"><i data-feather="shield"></i> Cybersecurity</h3>
+          <p class="desc">Capture‑the‑flag labs and homelab security hardening for continuous learning.</p>
+        </article>
+        <article class="card">
+          <h3 class="item-title"><i data-feather="users"></i> Community</h3>
+          <p class="desc">Member of AHEPA; Theta Chi Fraternity — Resolute Man chair.</p>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">© <span id="y"></span> Bill Spanos</footer>
+  <script>feather.replace(); document.getElementById('y').textContent = new Date().getFullYear();</script>
+</body>
+
+</html>
