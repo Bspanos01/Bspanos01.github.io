@@ -31,23 +31,40 @@
         <article class="project">
           <img class="project-img" src="images/Server.jpg" alt="A picture of the some of the home lab hardware" />
           <h3 class="item-title">Cisco UCS C220 M4 Home Lab</h3>
-          <p class="desc">Proxmox server with Linux/Windows VMs for AI experimentation and cybersecurity training (Kali,
-            hardening, vuln assessments).</p>
+          <p class="desc">Built a virtualized lab for AI and cybersecurity. I run Proxmox with Windows Server and Linux
+            VMs (Kali, Ubuntu). Labs include network segmentation with VLANs, VPN, user/group policy hardening, and
+            vulnerability scanning. This environment also hosts dev services and lets me benchmark Python/ML workloads.
+          </p>
         </article>
         <article class="project">
-          <!--mg class="project-img" src="images/proj2.png" alt="Screenshot of market scanner" /-->
           <h3 class="item-title">Real‑Time Market Scanner (Python)</h3>
-          <p class="desc">Scans large stock datasets using RSI, MACD, SCTR; designed for fast pre‑market checks.</p>
+          <p class="desc">A fast CLI tool that screens a watchlist and ranks tickers with a composite score built from
+            RSI, MACD, and an SCTR-style metric.
+            The script ingests OHLCV data, computes indicators with vectorized operations, and highlights momentum or
+            mean-reversion setups with a short rationale.
+            Results are printed as a clean console table and saved to CSV for journaling and follow-up.
+            Built to speed up pre-market prep and reduce decision noise.</p>
         </article>
         <article class="project">
           <h3 class="item-title">Python Coffee Shop Simulation</h3>
-          <p class="desc">Virtual barista conversation, order customization, and transactions for a realistic CLI
-            experience.</p>
+          <p class="desc">An interactive command-line app where users act as customers, build drinks from a menu (size,
+            milk, syrups), and check out with a formatted receipt.
+            The program emphasizes clean functions and data structures (order/items, pricing helpers), strong input
+            validation, and clear user prompts.
+            Totals include add-ons and sales tax, and an optional CSV log records each order for daily summaries.
+            It’s a small but complete example of control flow, state, and user experience in a pure-Python project.
+          </p>
         </article>
         <article class="project">
-          <h3 class="item-title">News‑Sentiment ML Signals</h3>
-          <p class="desc">Learns from historical economic news to estimate sentiment and emit predictive trading
-            signals.</p>
+          <mg class="project-img" src="images/NewsAI.png" alt="Screenshot of News AI" />
+          <h3 class="item-title">News‑Sentiment AI Signals</h3>
+          <p class="desc">A lightweight NLP pipeline that scores financial headlines and emits a simple
+            long/neutral/avoid signal.
+            Headlines are cleaned (lowercasing, punctuation/stopword removal), vectorized with TF-IDF, and modeled using
+            Logistic Regression or Naive Bayes.
+            Labels are aligned to next-session returns to keep evaluation honest, and outputs include predicted
+            sentiment with confidence for each headline.
+            The goal is transparent baseline signals for journaling not “black box” predictions.</p>
         </article>
       </div>
     </section>

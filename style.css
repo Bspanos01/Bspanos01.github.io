@@ -54,7 +54,7 @@ img {
 
 .nav {
     display: flex;
-    gap: .6rem;
+    gap: 0.6rem;
     flex-wrap: wrap
 }
 
@@ -196,8 +196,8 @@ img {
 .pill-list {
     display: flex;
     flex-wrap: wrap;
-    gap: .6rem;
-    margin-top: .4rem
+    gap: 0.6rem;
+    margin-top: .3rem
 }
 
 .pill-list li {
@@ -238,7 +238,7 @@ img {
 }
 
 .thumb {
-    width: 20%;
+    width: 50%;
     max-height: 220px;
     object-fit: cover;
     border-radius: 12px;
